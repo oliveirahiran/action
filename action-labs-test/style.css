@@ -1,0 +1,14 @@
+/*
+Theme Name: Action Labs Test
+Author: Hiran Oliveira
+Description: Tema desenvolvido para teste técnico baseado em layout Figma.
+Version: 1.0.0
+Text Domain: teste-wp-figma
+*/
+
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
